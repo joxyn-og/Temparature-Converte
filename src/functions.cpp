@@ -2,14 +2,14 @@
 
 double convertCelicuis(double &degreesFerenheit)
 {
-    int celicuis;
+    double celicuis;
     celicuis = ((degreesFerenheit - 32) * (5.0 / 9.0));
     return celicuis;
 }
 
-double convertFerenheit(float &degreesCelicuis)
+double convertFerenheit(double &degreesCelicuis)
 {
-    int ferenheit;
+    double ferenheit;
     ferenheit = (degreesCelicuis * (9.0 / 5.0) + 32);
     return ferenheit;
 }

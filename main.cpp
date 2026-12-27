@@ -8,7 +8,7 @@ int main()
     {
         std::cout << 
             "[TEMPERATURE CONVERTER]\n" <<
-            "|---------------------"
+            "|---------------------\n"
             "[1]-convert celicuis\n" << 
             "[2]-convert ferenheit\n" <<
             "[3]-exit\n";
